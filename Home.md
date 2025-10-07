@@ -13,3 +13,8 @@ Gauge : pour avoir une aiguille de suivi
 
 <img width="1059" height="778" alt="image" src="https://github.com/user-attachments/assets/6578e93f-eead-4a01-9c67-8ff3583645e7" />
 
+
+On a réfléchit à des sujets de projet (idées : solution somnambule (difficulté : détecter quand la personne dort vraiment), personnes âgées souffrant de troubles cognitifs, détecteur de substances nocifs chimiques en usine).
+
+On a creusé sur comment fonctionne le capteur d'émotions : il calcule conductivité sur la peau puis il estime les émotions.
+
