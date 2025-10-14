@@ -18,3 +18,8 @@ On a réfléchit à des sujets de projet (idées : solution somnambule (difficul
 
 On a creusé sur comment fonctionne le capteur d'émotions : il calcule conductivité sur la peau puis il estime les émotions.
 
+
+Nouvelle adresse IP du rasberry pi : 172.18.32.42 
+
+flows ( exportation de node red )
+
